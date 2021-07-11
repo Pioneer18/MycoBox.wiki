@@ -1,3 +1,4 @@
+
 Temperature:
 - Air Conditioner: conditions to turn on PID (or it's always on!)
   #1) If the outside air temperature is higher than the required temperature
